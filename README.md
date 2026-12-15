@@ -16,7 +16,7 @@ cmake --build build
 Expected output
 
 ```text
-Hello, World!
+Hello from my cross-platform development environment!
 ```
 
 ## Project structure
